@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>OK Computer!</title>
+        <item>
+            <title>0.1.0-rc.7</title>
+            <pubDate>Wed, 30 Dec 2026 08:56:24 GMT</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description xml:lang="en" sparkle:format="plain-text">• v0.1.0-rc.7 · Follow the work on your phone — See the latest progress alongside the previous reply, screenshots and recordings while a task runs.
+• Send a follow-up — Enable “View and continue” for your phone to type or dictate instructions. You can also steer Codex mid-task when the active turn can be verified.
+• Check for updates on your Mac — In About, check manually, enable automatic checks or choose to install updates when you quit.</description>
+            <description xml:lang="zh-Hans" sparkle:format="plain-text">• v0.1.0-rc.7 · 手机上看进度和结果 — 运行中也能查看上一轮回答、截图和录屏，以及这一轮的最新进度。
+• 补充一句，继续原会话 — 为手机开启「查看并继续」后，可打字或听写下一步。能核对当前轮次的 Codex 会话还支持中途补充。
+• 从 Mac 上检查更新 — 在「关于」里可选择手动检查、自动检查，或让更新在退出应用时自动安装。</description>
+            <description xml:lang="zh-Hant" sparkle:format="plain-text">• v0.1.0-rc.7 · 用手機看進度和結果 — 任務執行時也能查看上一輪的回覆、截圖和螢幕錄影，以及這一輪的最新進度。
+• 補充一句，繼續原對話 — 為手機開啟「查看並繼續」後，可打字或聽寫下一步。能確認目前回合的 Codex 對話也支援中途補充。
+• 在 Mac 上檢查更新 — 在「關於」裡可選擇手動檢查、自動檢查，或讓更新在結束 App 時自動安裝。</description>
+            <description xml:lang="es" sparkle:format="plain-text">• v0.1.0-rc.7 · Sigue el trabajo desde el móvil — Mientras se ejecuta una tarea, consulta el progreso junto con la respuesta, las capturas y los vídeos de la ronda anterior.
+• Envía nuevas indicaciones — Activa «Ver y continuar» para escribir o dictar indicaciones. También puedes intervenir en Codex si se puede verificar el turno en curso.
+• Busca actualizaciones en el Mac — En Acerca de, busca actualizaciones a mano, activa la búsqueda automática o elige instalarlas al salir.</description>
+            <description xml:lang="ja" sparkle:format="plain-text">• v0.1.0-rc.7 · スマホで進捗と成果を確認 — タスクの実行中に、現在の進捗と前回の回答、スクリーンショット、画面収録を一緒に確認できます。
+• 元のセッションに追加で指示 — スマホの「表示して続行」をオンにすると、文字や音声で指示を送れます。実行中のターンを確認できる Codex では途中でも指示を追加できます。
+• Mac でアップデートを確認 — 「このアプリについて」で、手動確認、自動確認、終了時の自動インストールを選べます。</description>
+            <okcNotes>{"en": "• v0.1.0-rc.7 · Follow the work on your phone — See the latest progress alongside the previous reply, screenshots and recordings while a task runs.\n• Send a follow-up — Enable “View and continue” for your phone to type or dictate instructions. You can also steer Codex mid-task when the active turn can be verified.\n• Check for updates on your Mac — In About, check manually, enable automatic checks or choose to install updates when you quit.", "zh-Hans": "• v0.1.0-rc.7 · 手机上看进度和结果 — 运行中也能查看上一轮回答、截图和录屏，以及这一轮的最新进度。\n• 补充一句，继续原会话 — 为手机开启「查看并继续」后，可打字或听写下一步。能核对当前轮次的 Codex 会话还支持中途补充。\n• 从 Mac 上检查更新 — 在「关于」里可选择手动检查、自动检查，或让更新在退出应用时自动安装。", "zh-Hant": "• v0.1.0-rc.7 · 用手機看進度和結果 — 任務執行時也能查看上一輪的回覆、截圖和螢幕錄影，以及這一輪的最新進度。\n• 補充一句，繼續原對話 — 為手機開啟「查看並繼續」後，可打字或聽寫下一步。能確認目前回合的 Codex 對話也支援中途補充。\n• 在 Mac 上檢查更新 — 在「關於」裡可選擇手動檢查、自動檢查，或讓更新在結束 App 時自動安裝。", "es": "• v0.1.0-rc.7 · Sigue el trabajo desde el móvil — Mientras se ejecuta una tarea, consulta el progreso junto con la respuesta, las capturas y los vídeos de la ronda anterior.\n• Envía nuevas indicaciones — Activa «Ver y continuar» para escribir o dictar indicaciones. También puedes intervenir en Codex si se puede verificar el turno en curso.\n• Busca actualizaciones en el Mac — En Acerca de, busca actualizaciones a mano, activa la búsqueda automática o elige instalarlas al salir.", "ja": "• v0.1.0-rc.7 · スマホで進捗と成果を確認 — タスクの実行中に、現在の進捗と前回の回答、スクリーンショット、画面収録を一緒に確認できます。\n• 元のセッションに追加で指示 — スマホの「表示して続行」をオンにすると、文字や音声で指示を送れます。実行中のターンを確認できる Codex では途中でも指示を追加できます。\n• Mac でアップデートを確認 — 「このアプリについて」で、手動確認、自動確認、終了時の自動インストールを選べます。"}</okcNotes>
+            <enclosure url="https://github.com/ryekee/OKComputer_Release/releases/download/v0.1.0-rc.7/OKComputer-0.1.0-rc.7.dmg" length="15404407" type="application/octet-stream" sparkle:edSignature="Ues6NJyYFRDeJKF5CrQYFSS91BY1mDQjC30UTCur3cq+fBH7R/y5CeIehRI+B6Srri/sZGXYTdn5RWYuhaB1Cw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: ZOp/1A4oQdHYK0GlQ+Ii/ZWyyrrpL78EpCw9J/n8vxT7Z7iiZqVMibAhkDmixBkIHUOuJOgFfcgS0GtuvrnJCw==
+length: 6657
+-->
